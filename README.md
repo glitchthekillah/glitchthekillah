@@ -6,13 +6,15 @@ Independent software developer and gamer in Canada. I build the apps I want to u
 
 ## Apps
 
-| | |
-|---|---|
-| [**Zenithfin**](https://glitchthekillah.com/apps/zenithfin/) | Movies, shows, music, books and manga in one app, from your own server. [Repo](https://github.com/glitchthekillah/Zenith) |
-| [**ZenithClipper**](https://glitchthekillah.com/apps/zenithclipper/) | Keeps the last few minutes of your game and saves a clip on a hotkey. [Repo](https://github.com/glitchthekillah/ZenithClipper) |
-| [**Zenith Hub**](https://glitchthekillah.com/apps/zenith-hub/) | Every Zenith app in one place. Install, update and open in one click. [Repo](https://github.com/glitchthekillah/ZenithHub) |
-| [**ZenithOverdrive**](https://glitchthekillah.com/apps/zenithoverdrive/) | Gaming mode for Windows, one tap. [Repo](https://github.com/glitchthekillah/ZenithOverdrive) |
-| [**The Almighty**](https://glitchthekillah.com/apps/the-almighty/) | A Discord bot that does a bit of everything. [thealmightybot.com](https://thealmightybot.com) |
+| | | |
+|---|---|---|
+| <img src="images/solara.png" width="44" alt=""> | [**Solara**](https://solara.zenithapp.dev) | A media server and the apps to go with it: movies, shows, music and books from your own server. [Downloads](https://github.com/glitchthekillah/zenith-solara-releases/releases/latest) |
+| <img src="images/umbra.png" width="44" alt=""> | [**Umbra**](https://umbra.zenithapp.dev) | The request site for your media server: friends ask for what isn't there yet. [Downloads](https://github.com/glitchthekillah/zenith-umbra-releases) |
+| <img src="images/vega.png" width="44" alt=""> | [**Vega**](https://vega.zenithapp.dev) | A panel for your whole server, with every app in orbit around a black hole. In final testing. |
+| <img src="images/clipper.png" width="44" alt=""> | [**ZenithClipper**](https://glitchthekillah.com/apps/zenithclipper/) | Keeps the last few minutes of your game and saves a clip on a hotkey. [Repo](https://github.com/glitchthekillah/ZenithClipper) |
+| <img src="images/hub.png" width="44" alt=""> | [**Zenith Hub**](https://glitchthekillah.com/apps/zenith-hub/) | Every Zenith app in one place. Install, update and open in one click. [Repo](https://github.com/glitchthekillah/ZenithHub) |
+| <img src="images/overdrive.png" width="44" alt=""> | [**ZenithOverdrive**](https://glitchthekillah.com/apps/zenithoverdrive/) | Gaming mode for Windows, one tap. [Repo](https://github.com/glitchthekillah/ZenithOverdrive) |
+| <img src="images/almighty.png" width="44" alt=""> | [**The Almighty**](https://glitchthekillah.com/apps/the-almighty/) | A Discord bot that does a bit of everything. [thealmightybot.com](https://thealmightybot.com) |
 
 The Zenith apps share one Zenith account, so your profile, servers and library follow you between devices.
 
